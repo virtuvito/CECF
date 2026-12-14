@@ -10,6 +10,13 @@
 <meta property="og:description" content="De mãos dadas com o futuro! Escola no Jardim Gláucia, Belford Roxo. Agende sua visita.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://correadefreitas.netlify.app/">
+<meta property="og:image" content="https://correadefreitas.netlify.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Centro Educacional Corrêa de Freitas: o futuro do seu filho começa aqui">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://correadefreitas.netlify.app/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,14 +29,19 @@
   "name": "Centro Educacional Corrêa de Freitas",
   "alternateName": "CECF",
   "slogan": "De mãos dadas com o futuro!",
+  "url": "https://correadefreitas.netlify.app/",
+  "image": "https://correadefreitas.netlify.app/og-image.png",
   "telephone": "+55-21-99873-1192",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Rua Nero, Lote 04, Quadra 27",
     "addressLocality": "Belford Roxo",
     "addressRegion": "RJ",
+    "postalCode": "26195-150",
     "addressCountry": "BR"
   },
+  "geo": {"@type": "GeoCoordinates", "latitude": -22.7577683, "longitude": -43.3537248},
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Centro%20Educacional%20Corr%C3%AAa%20de%20Freitas&query_place_id=ChIJ0dGqIWRlmQARMeiB3-AcMJQ",
   "sameAs": ["https://www.instagram.com/correadefreitas.oficial/"]
 }
 </script>
@@ -70,6 +82,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--laranja);outline-offset:3px;border-radius:6px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pular:focus{position:fixed;left:12px;top:12px;width:auto;height:auto;clip:auto;z-index:100;background:var(--verde-escuro);color:#fff;padding:.8em 1.2em;border-radius:999px;font-weight:600;text-decoration:none}
 
 h1,h2,h3{font-family:var(--fonte);line-height:1.12;margin:0;letter-spacing:-0.02em}
 h2{font-size:clamp(1.9rem, 4vw, 2.75rem);font-weight:700;color:var(--verde-escuro)}
@@ -187,7 +200,7 @@ p{margin:0}
 .escola .texto p + p{margin-top:16px}
 .escola .texto p{color:var(--tinta-suave);font-weight:300;font-size:1.1rem;max-width:56ch}
 .escola .texto h2{margin-bottom:22px}
-@media (max-width: 860px){ .escola .wrap{grid-template-columns:1fr} .pilares li:nth-child(n){margin-left:0} }
+@media (max-width: 860px){ .escola .wrap{grid-template-columns:1fr} }
 .escola .familia{
   margin-top:28px;display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:var(--raio-m);
   background:var(--laranja-claro);color:var(--laranja-escuro);font-weight:600
@@ -206,9 +219,16 @@ p{margin:0}
 .pilares .ic svg{width:32px;height:32px}
 .pilares h3{font-size:1.2rem;margin-bottom:4px}
 .pilares p{font-size:.98rem;color:var(--tinta-suave);font-weight:300}
+@media (max-width: 860px){
+  .pilares li:nth-child(n){margin-left:0}
+}
+@media (max-width: 420px){
+  .pilares li{grid-template-columns:52px 1fr;gap:14px;padding:20px 18px}
+  .pilares .ic{width:52px;height:52px}
+  .pilares .ic svg{width:26px;height:26px}
+}
 
 /* Ensino */
-.ensino{background:linear-gradient(180deg, var(--papel) 0, var(--menta) 0)}
 .ensino{background:var(--menta)}
 .etapas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .etapa{
@@ -311,6 +331,7 @@ p{margin:0}
 .dados .ic svg{width:22px;height:22px}
 .dados strong{display:block;font-weight:600}
 .dados span,.dados a{color:var(--tinta-suave);font-weight:300}
+.dados a.rota{display:inline-block;margin-top:8px;color:var(--verde);font-weight:600;text-decoration-thickness:2px;text-underline-offset:4px}
 .mapa{border-radius:var(--raio-g);overflow:hidden;min-height:360px;background:var(--menta);border:1px solid var(--linha)}
 .mapa iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
 @media (max-width: 860px){ .contato .wrap{grid-template-columns:1fr} }
@@ -380,7 +401,7 @@ p{margin:0}
   </defs>
 </svg>
 
-<a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+<a class="sr-only pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
   <div class="wrap">
@@ -655,7 +676,7 @@ p{margin:0}
       </details>
       <details>
         <summary>Onde fica a escola?</summary>
-        <p>Na Rua Nero, Lote 04, Quadra 27, no Jardim Gláucia, em Belford Roxo – RJ. O mapa no fim da página ajuda a traçar a rota.</p>
+        <p>Na Rua Nero, Lote 04, Quadra 27, no Jardim Gláucia, em Belford Roxo – RJ. O mapa no fim da página mostra o local, e o link <a href="https://www.google.com/maps/dir/?api=1&destination=Centro%20Educacional%20Corr%C3%AAa%20de%20Freitas&destination_place_id=ChIJ0dGqIWRlmQARMeiB3-AcMJQ" target="_blank" rel="noopener">Como chegar</a> abre a rota no Google Maps.</p>
       </details>
       <details>
         <summary>Como faço para saber o valor da mensalidade?</summary>
@@ -676,7 +697,7 @@ p{margin:0}
       <h2>Venha nos conhecer</h2>
       <ul class="dados">
         <li><span class="ic"><svg aria-hidden="true"><use href="#i-local"/></svg></span>
-          <div><strong>Endereço</strong><span>Rua Nero, Lote 04, Quadra 27<br>Jardim Gláucia, Belford Roxo – RJ</span></div></li>
+          <div><strong>Endereço</strong><span>Rua Nero, Lote 04, Quadra 27<br>Jardim Gláucia, Belford Roxo – RJ<br>CEP 26195-150</span><br><a class="rota" href="https://www.google.com/maps/dir/?api=1&destination=Centro%20Educacional%20Corr%C3%AAa%20de%20Freitas&destination_place_id=ChIJ0dGqIWRlmQARMeiB3-AcMJQ" target="_blank" rel="noopener">Como chegar pelo Google Maps</a></div></li>
         <li><span class="ic"><svg aria-hidden="true"><use href="#i-whats"/></svg></span>
           <div><strong>WhatsApp</strong><a href="https://wa.me/5521998731192" target="_blank" rel="noopener">(21) 99873-1192</a></div></li>
         <li><span class="ic"><svg aria-hidden="true"><use href="#i-tel"/></svg></span>
@@ -687,7 +708,7 @@ p{margin:0}
     </div>
     <div class="mapa">
       <iframe title="Mapa: Centro Educacional Corrêa de Freitas" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-        src="https://www.google.com/maps?q=Rua+Nero,+Jardim+Gl%C3%A1ucia,+Belford+Roxo+-+RJ&output=embed"></iframe>
+        src="https://www.google.com/maps?q=Centro+Educacional+Corr%C3%AAa+de+Freitas,+R.+Nero,+Lote+04+-+Quadra+27+-+Jardim+Gl%C3%A1ucia,+Belford+Roxo+-+RJ,+26195-150&ll=-22.7577683,-43.3537248&z=17&output=embed"></iframe>
     </div>
   </div>
 </section>
